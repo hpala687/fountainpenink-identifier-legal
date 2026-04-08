@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fountain Pen & Ink Identifier — Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for the Fountain Pen & Ink Identifier mobile app." />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap header-row">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <strong>Fountain Pen & Ink Identifier</strong>
+        </div>
+        <nav aria-label="Primary">
+          <a class="active" href="../privacy/">Privacy</a>
+          <a href="../terms/">Terms</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <main role="main">
+        <div class="badge">Last updated: 8 April 2026</div>
+        <h1>Privacy Policy</h1>
+        <p class="muted">This Privacy Policy explains how Fountain Pen & Ink Identifier (“the App”, “we”, “us”) handles information when you use the App.</p>
+        <p class="callout"><strong>At a glance</strong>: pen and ink analysis is not purely on-device. When you request an analysis, your selected image may be uploaded to our cloud infrastructure, processed on the server, and the result may be saved to your history.</p>
+
+        <h2 id="summary">Quick Summary</h2>
+        <ul>
+          <li>The App uses anonymous Firebase Authentication to create an app account identifier.</li>
+          <li>When you analyse a fountain pen or ink, the selected image may be uploaded to Firebase Storage.</li>
+          <li>A Cloud Function retrieves the request and uses OpenRouter-based AI services to generate identification text and reference value guidance.</li>
+          <li>Analysis results and collection history may be stored in Firestore so you can revisit prior scans.</li>
+          <li>Subscription status is handled through Apple In-App Purchase and RevenueCat.</li>
+          <li>If you email support, we receive your email address and whatever message content you send.</li>
+          <li>We do not sell personal data or share it with advertisers.</li>
+        </ul>
+
+        <h2 id="data-we-collect">Information We Collect</h2>
+        <h3>Anonymous account identifiers</h3>
+        <p>To provide core features, the App may create an anonymous Firebase Authentication user. This lets us associate saved analyses, collection data, and purchase state with your device-level app account.</p>
+
+        <h3>Images and analysis requests</h3>
+        <p>When you select a photo from the camera or photo library and request an analysis, the image may be uploaded to Firebase Storage. Our backend then retrieves the image and sends relevant content to OpenRouter and its underlying model providers to generate structured results.</p>
+        <p>The uploaded image and generated result may also be used to populate your saved analysis history and collection features inside the App.</p>
+
+        <h3>Saved collection data</h3>
+        <p>If you use collection features, we may store analysis metadata in Firestore, such as timestamps, generated identification details, value estimates, notes, and references needed to display your saved history.</p>
+
+        <h3>Purchase and subscription data</h3>
+        <p>Subscriptions and purchases are processed by Apple. We use RevenueCat to validate and synchronize entitlement status. We do not receive or store your full payment card number.</p>
+
+        <h3>Diagnostics and support</h3>
+        <p>We may receive limited diagnostics needed to keep the App reliable, such as app version, device model, or error information. If you contact support, we receive your email address and the contents of your message.</p>
+
+        <h2 id="how-we-use">How We Use Information</h2>
+        <ul>
+          <li>Provide pen and ink identification, reference value guidance, and collection features.</li>
+          <li>Store your analysis history so you can review prior results.</li>
+          <li>Validate premium access and restore purchases.</li>
+          <li>Improve reliability, fix bugs, and respond to support requests.</li>
+        </ul>
+
+        <h2 id="sharing">Service Providers and Sharing</h2>
+        <p>We use service providers to operate the App, including Firebase (authentication, storage, database, and backend functions), OpenRouter and underlying AI model providers for analysis processing, RevenueCat for purchase status management, and Apple for billing. These providers process data only as needed to provide their services.</p>
+        <ul>
+          <li>We do <strong>not</strong> sell personal data.</li>
+          <li>We do not share personal data with advertisers or data brokers.</li>
+          <li>We may disclose information if required by law or to protect our rights, safety, or users.</li>
+        </ul>
+
+        <h2 id="retention">Data Retention</h2>
+        <ul>
+          <li><strong>Images and analysis data:</strong> retained only as long as needed to provide your saved history, improve processing, or meet legal obligations.</li>
+          <li><strong>Anonymous account identifiers:</strong> retained while the app account remains active or until deletion is requested where feasible.</li>
+          <li><strong>Support communications:</strong> retained as long as reasonably necessary to resolve your request and keep records.</li>
+        </ul>
+
+        <h2 id="permissions">Device Permissions</h2>
+        <ul>
+          <li><strong>Camera:</strong> used when you choose to capture a pen or ink image.</li>
+          <li><strong>Photo Library:</strong> used when you choose to import or save an image.</li>
+        </ul>
+
+        <h2 id="security">Security</h2>
+        <p>We use reasonable technical and organizational measures to protect information, but no system can guarantee absolute security. Please avoid sending sensitive personal information by email.</p>
+
+        <h2 id="rights">Your Rights</h2>
+        <p>Depending on your location, you may have rights to access, correct, delete, or object to certain processing of your personal data. Contact us at <a href="mailto:hpapphelp@gmail.com">hpapphelp@gmail.com</a> for privacy-related requests.</p>
+
+        <h2 id="children">Children</h2>
+        <p>The App is not directed to children under 13, and we do not knowingly collect personal data from children under 13. If you believe a child has provided personal data, contact us so we can review the request.</p>
+
+        <h2 id="changes">Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will update the “Last updated” date above when material changes are made.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>If you have questions about privacy or this Policy, contact us at: <a href="mailto:hpapphelp@gmail.com">hpapphelp@gmail.com</a>.</p>
+
+        <div class="footer">
+          <span><a href="../terms/">Terms of Service</a></span>
+          <span> • </span>
+          <span><a href="../privacy/">Privacy Policy</a></span>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
